@@ -1,4 +1,3 @@
-Mencionar las actividades realizadas respecto al curso y el desafío semanal
 El desafío semanal consistió en configurar el movimiento del duckiebot, en donde se configuró con que teclas y con cual velocidad (lineal/angular) avanza el duckiebot.
 
 ● ¿Cómo enfrentaste el desafío?
