@@ -6,8 +6,4 @@ Me fueron de mucha ayuda los conceptos vistos en clases, ya que así pude conoce
 
 Lo más complejo del desafío fue saber como actualizar el repositorio de GitHub (nube), ya que se me confundían los comandos.
 
-● Si no alcanzaste a realizar todo ¿A qué se debió? ¿Qué acciones podrías realizar para
-enfrentar estas dificultades?
-
-
 Gracias al desafío semanal pude comprender y empezar a manejar los comandos de git (git add, git commit, etc.) y además pude conocer y modificar como se mueve el duckiebot.
