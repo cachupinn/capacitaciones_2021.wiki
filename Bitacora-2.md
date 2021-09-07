@@ -4,7 +4,7 @@ El desafío semanal consistió en configurar el movimiento del duckiebot, en don
 
 
 ● ¿Fueron de utilidad los conceptos vistos en clases? ¿Por qué?
-Me fueron de mucha ayuda los conceptos vistos en clases, ya que así pude conocer como funcionan los comandos de git y como puedo relacionar los archivos de mi computador al repositorio de GitHub. Además, pude entender como funciona el archivo "__mov_duckiebot.py__" y entendí que tenía que modificar en tal archivo.
+Me fueron de mucha ayuda los conceptos vistos en clases, ya que así pude conocer como funcionan los comandos de git y como puedo relacionar los archivos de mi computador al repositorio de GitHub. Además, pude entender como funciona el archivo __mov_duckiebot.py__ y entendí que tenía que modificar en tal archivo.
 
 ● ¿Qué fue lo más complejo del desafío y cómo lo desarrollaste?
 Lo más complejo del desafío fue saber como actualizar el repositorio de GitHub (nube), ya que se me confundían los comandos.
