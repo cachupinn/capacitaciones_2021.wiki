@@ -2,8 +2,10 @@ Para el desafío semanal se realizó una actividad para introducir a la visión 
 
 En el archivo $det\_patos.py$ obtenido del repositorio de Duckietown en GitHub, se trabajó con la librería _OpenCV_ de Python. Primero se realizó un filtrado por colores amarillos, definiendo 
 
-`    lower_yellow = np.array([255, 100, 0])`
+    `lower_yellow = np.array([255, 100, 0])`
+
     `upper_yellow = np.array([255, 255, 70])`
+
     `min_area = 2500`
 
 
@@ -15,7 +17,7 @@ Luego, se trasformó de espacio a HSV y se definió una máscara para filtrar lo
 Luego, se definió el blob como
 
 
-`    contours, hierarchy = cv2.findContours(mask, cv2.RETR_TREE, cv2.CHAIN_APPROX_SIMPLE)`
+    `contours, hierarchy = cv2.findContours(mask, cv2.RETR_TREE, cv2.CHAIN_APPROX_SIMPLE)`
 
     `# Iterar sobre contornos y dibujar bounding box de los patos`
     `for cnt in contours:`
@@ -30,7 +32,7 @@ Luego, se definió el blob como
 
 Finalmente, se muestra en una ventana llamada "patos" la observación del simulador, y también se muestra en una ventana llamada "filtrado" la imagen filtrada, como se muestra a continuación
 
-`    # Con los bounding boxes dibujados`
+    `# Con los bounding boxes dibujados`
     `cv2.imshow('patos', cv2.cvtColor(obs, cv2.COLOR_RGB2BGR))`
     `cv2.imshow('filtrado', cv2.cvtColor(img_out, cv2.COLOR_BGR2RGB))`
 
