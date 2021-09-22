@@ -1,6 +1,6 @@
 Para el desafío semanal se realizó una actividad para introducir a la visión computacional que consistió en implementar un sistema de segmentación por color. 
 
-En el archivo $det\_patos.py$ obtenido del repositorio de Duckietown en GitHub, se trabajó con la librería _OpenCV_ de Python. Primero se realizó un filtrado por colores amarillos, definiendo 
+En el archivo _det_patos.py_ obtenido del repositorio de Duckietown en GitHub, se trabajó con la librería _OpenCV_ de Python. Primero se realizó un filtrado por colores amarillos, definiendo 
 
     `lower_yellow = np.array([255, 100, 0])`
 
