@@ -6,6 +6,6 @@ Utilizando lo anteriormente mencionado, se calculó la distancia real, la aproxi
 
 Los conceptos vistos en clases fueron de mucha ayuda para realizar el desafío, ya que así se puede entender mejor como trabajar con las distancias y como calcularlas.
 
-Lo más complejo del desafío fue calcular la constante "C", pues no entendía bien de donde salía y como se calculaba. Además, me costo lograr que el duckiebot dejara de avanzar cuando este estuviera muy cerca del patito sin que el programa se cerrara, ya que no sabía bien como ingresar al diccionario. Sin embargo, logré entender como calcular "C" y pude acceder al diccionario para que el duckiebot dejara de avanzar cuando estuviera muy cerca del patito. 
+Lo más complejo del desafío fue calcular la constante "C", pues no entendía bien de donde salía y como se calculaba. Además, me costo lograr que el duckiebot dejara de avanzar cuando este estuviera muy cerca del patito sin que el programa se cerrara, ya que no sabía bien como ingresar al diccionario. Sin embargo, logré entender como calcular "C", pero no pude acceder al diccionario para que el duckiebot dejara de avanzar cuando estuviera muy cerca del patito. 
 
 Finalmente, gracias a este desafío pude aprender a trabajar con distancias en el simulador y a como crear alertas.
